@@ -1,6 +1,6 @@
-# 🛒 Retail ETL Pipeline using PySpark
+# Retail ETL Pipeline using PySpark
 
-## 📌 Project Overview
+##  Project Overview
 
 This project is a modular ETL (Extract, Transform, Load) pipeline built using **PySpark** on the Brazilian **Olist E-commerce Dataset**.
 
@@ -32,7 +32,7 @@ Required files:
 ---
 ---
 
-# 🚀 Technologies Used
+#  Technologies Used
 
 - Python 3.x
 - PySpark
@@ -42,7 +42,7 @@ Required files:
 
 ---
 
-# 📂 Dataset
+#  Dataset
 
 Brazilian Olist E-Commerce Dataset
 
@@ -59,7 +59,7 @@ Datasets used:
 
 ---
 
-# 📁 Project Structure
+#  Project Structure
 
 ```
 Retail_ETL_Project/
@@ -82,7 +82,7 @@ Retail_ETL_Project/
 
 ---
 
-# ⚙️ ETL Workflow
+#  ETL Workflow
 
 ```
 Extract
@@ -102,7 +102,7 @@ Load (Parquet / CSV)
 
 ---
 
-# 📊 Business Reports
+#  Business Reports
 
 The project generates multiple business reports including:
 
@@ -149,7 +149,7 @@ The project generates multiple business reports including:
 
 ---
 
-# 🔥 PySpark Concepts Demonstrated
+#  PySpark Concepts Demonstrated
 
 - DataFrame API
 - Joins
@@ -166,7 +166,7 @@ The project generates multiple business reports including:
 
 ---
 
-# 📈 Output
+#  Output
 
 Reports can be written in:
 
@@ -181,7 +181,7 @@ data/output/
 
 ---
 
-# ▶️ How to Run
+#  How to Run
 
 Clone the repository
 
@@ -217,13 +217,13 @@ python src/main.py
 
 ---
 
-# ⚠️ Note
+#  Note
 
 When running on Windows using PySpark installed via pip, writing Parquet files may require Hadoop (`winutils.exe`) and the `HADOOP_HOME` environment variable. If this is not configured, comment out the `save_dataframe()` calls while running the project.
 
 ---
 
-# 🎯 Skills Demonstrated
+#  Skills Demonstrated
 
 - ETL Pipeline Development
 - Data Cleaning
@@ -237,12 +237,8 @@ When running on Windows using PySpark installed via pip, writing Parquet files m
 
 ---
 
-# 👨‍💻 Author
+#  Author
 
 **Ram Surendra Sai**
 
 Aspiring Data Engineer
-
-GitHub: https://github.com/<your-github-username>
-
-LinkedIn: https://linkedin.com/in/<BATNA RAMA SURENDRA SAI>
