@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+myenv/
+
+# Raw Dataset
+data/raw/
+
+# Output
+data/output/
+
+# VS Code
+.vscode/
+
+# IDE
+.idea/
